@@ -7,8 +7,8 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Студент 1 |Фермиянов Амиржан|k1yobala6767|
+| Студент 2 |Байдильдина Анеля| |
 
 ## Условие
 
@@ -164,9 +164,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что удалили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда eat | | |
-| 2. Хлеб | | |
-| 3. Голод | | |
+| 1. Команда eat | Actions.cs, Commands.cs, Game.cs | метод Actions.Eat, ветка case "eat" и строка с Item.Food в UseItem, подсказка eat в Commands.Help |
+| 2. Хлеб | Item.cs, Catalog.cs, Levels.cs, Renderer.cs | константа Item.Food, метод Catalog.Bread, строка Catalog.Bread() в Levels.CreateGoods, ветка Item.Food в Renderer.LootSymbol |
+| 3. Голод | Player.cs, Game.cs, Renderer.cs | константа Player.MaxHunger, свойство Player.Hunger, методы Player.GetHungry и Player.Feed, вызов Player.GetHungry() в Game.Execute, вывод сытости в Renderer.Status |
 
 ## Как выполнить
 
